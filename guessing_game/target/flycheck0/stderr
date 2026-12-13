@@ -1,0 +1,4 @@
+    Checking guessing_game v0.1.0 (/mnt/Work/Work/Learning Rust/guessing_game)
+error: could not compile `guessing_game` (bin "guessing_game") due to 4 previous errors; 3 warnings emitted
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `guessing_game` (bin "guessing_game" test) due to 4 previous errors; 3 warnings emitted
